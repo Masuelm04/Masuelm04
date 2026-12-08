@@ -10,11 +10,19 @@
 
 <h2 data-importer="text" align="left"><b>🚀 About me</b></h2>
 
-###
+<h4 align="center">
+  QA Engineer | Test Automation | Quality Engineering
+</h4>
 
-<p data-importer="text" align="center"><b>QA Engineer | QA Automation</b><br>Passionate about ensuring software reliability through thorough testing and automation. Experienced in manual QA, functional validation, test design, and defect identification, with a solid foundation in software development and databases. Focused on QA Automation, building robust and maintainable test suites with Playwright, Python, and Pytest, while applying API testing and CI/CD practices to make quality processes more efficient, reliable, and scalable. Open to continuous learning, contributing to automation projects, and creating reproducible test solutions that improve coverage and confidence.</p>
+Computer Systems Engineer specializing in software quality assurance, with professional experience in the banking sector and a strong focus on Test Automation and Quality Engineering.
 
-###
+I design and develop robust, scalable, and maintainable test automation frameworks using Playwright, Python, TypeScript, and Pytest, applying Page Object Model (POM), API testing, SQL data validation, and CI/CD practices.
+
+Passionate about software reliability, clean code, and continuous improvement, I aim to deliver efficient testing solutions that maximize coverage and confidence in software releases.
+
+<p align="center">
+  <i>Keep it simple. Build with quality.</i>
+</p>
 
 <h2 data-importer="text" align="left"><b>🧰 Tech Stack</b>
 </h2>
